@@ -1,0 +1,15 @@
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*~
+._*
+*.tmp
+
+# Source / working artifacts (not for deploy)
+*.xcf
+*.zip
+analysis_*.json
+analysis_*.txt
+analyze_*.py
+tag_*.py
+tags_result.*

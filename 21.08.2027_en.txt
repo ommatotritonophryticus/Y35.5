@@ -1,0 +1,248 @@
+ATTACHMENT TO CASE No. 08 / 10 · SEIZED MEDIUM · 21.08.2027
+(translated from Russian; translator's notes on Russia-specific realities at the end)
+================================================================
+
+5:24. It had been a long drive, route 25N-169, a '99 Toyota Corona under me, it's
+already starting to get light. From the cassette deck plays "Zvezda" by the band
+Kino [1], recorded back in my father's day when cassettes still mattered. Yeah, I
+could put in a head unit, but there's not much point, and when the need comes up
+an FM transmitter does the job. I take an LD from the pack, light it, open the
+window — and the cabin fills with air that's already pretty cold, with patches of
+fog here and there. Summer is ending. Good thing the road's almost over, and I'm
+pulling into Isakovka. Aunt Lyuda, as usual, is already out doing her chores; the
+other locals will be along soon. Life isn't easy these days — you've got to keep
+your own homestead going.
+
+I get out of the car, grab the bag of groceries, and step onto Aunt Lyuda's plot.
+— This is for you, everything you asked for: flour, sugar, oil, sponges, scrub
+cloths, detergent.
+— Oh, thank you, dear! Come in, have some tea...
+— No thanks, Aunt Lyuda, I've got a pile of things to do too, the roof's started
+leaking, after the downpour two days ago it got even worse.
+— All right then, run along, dear.
+
+I'm genuinely glad she's managing somehow. Losing her son in the assault [2] two
+years ago, and then a daughter-in-law who took the grandkids to her parents in
+Piter. At least they come once every six months; otherwise the poor woman
+wouldn't have coped at all.
+
+I helped carry the bags into the house and drove off to my place. An unremarkable
+little house at the edge of the village. The house is old, my great-grandfather
+built it. Grandfather built the shed. My parents left, but grandmother didn't want
+to, so she stayed. Now it's forever.
+
+I parked on the plot. Grabbed the cassettes, went into the house. At home — also an
+old player, an LG FFH-363AX. Grandfather was so proud when he hauled it home. Gave
+half of what he'd saved for it at the time. The old man loved music... and
+soldering. In the shed and the cellar there's a pile of boards, parts, even tubes
+he left behind, which, surprisingly, are alive. Yeah, he loved tube gear too. As a
+teenager in Vyborg he built himself a receiver, and got a smack from my
+great-grandfather for it. But that's another story.
+
+I take the cassettes, go down to the cellar, and grab the half-dead eee-pc that
+won't boot on the first try. Yeah, it's old, but it does its job. I start pulling
+the cassettes out one by one, carefully opening them and extracting the MicroSDs,
+with dumps of messages to relatives abroad, photos of family gatherings, and, of
+course, underground reports in photo and text — no way around that. Unfortunately,
+with the current level of device penetration there's no other way. You can't get
+anywhere without installing certificates; without showing your QR-passport [3]
+they won't even sell you cigarettes. They won't even take paper ones. That fucking
+Chestny Znak [4] with their system of tying cigarette packs to your passport. And
+God forbid your phone dies... During curfew [5] the cops won't even bother sorting
+it out — straight to 15 days. And for a repeat, the full two years [6].
+
+The files compress neatly into a dump. Yeah, 500 GB, this time I'm not even sure
+I'll manage it overnight. I have to make it, because the FSB [7] will start picking
+up the signal soon, and I'll need to change location.
+
+The files finished compressing by evening. Yeah, slow, but I have to thank all the
+gods, engineers and coders that on this little thing anything compresses at all and
+doesn't crash in the process, the way it did a year ago. I start assembling the
+station. Yeah, you have to know how to take a Starlink apart in pieces and re-solder
+it so that separately it looks either like shards of laptop boards or the remains
+of an old TV set. Good thing the assembly instructions and the necessary cables are
+there. And the old antenna from Tricolor TV [8] finally came in handy. Yeah, after
+ten years outside it's rusted through, but it does its job. Yeah, the whole thing
+looks like total garbage, but the inspectors during a check didn't even stop to
+think that grandpa's dusty junk could assemble into a transformer like that.
+
+Having gathered all this stuff into a backpack, along with food, a blanket, and a
+huge sheet of opaque plastic, I set out. The trip's not quick, I'll be at the spot
+only in about an hour and a half. Oh, finding this place took us a lot of time, but
+the signal quality there is many times better. Anywhere else the transmission would
+have to be done in two, or even three, passes.
+
+Reaching the place, I lay out everything needed, run Ethernet to the tarp, hook the
+laptop and the station up to a power bank, check the signal... There! Signal's
+stable, I write in the chat that I'm starting the transmission. The guys asked how
+much it came to in the end, and were surprised it had piled up to that much. Said
+they had only 150 GB for me. Eh... And we started out with some 5 GB, and the
+clients were only very specific ones... Mostly on a tip from the right people. But
+word of mouth works. No good will come of it, though.
+
+And so the night passed, smoke after smoke, gigabyte after gigabyte, and only the
+stars marched unhurried to the west.
+
+    Data transfer finished.
+    Time: 5h 41m 12s
+    Transferred: 536893912753 bytes
+    Received:  161561224812 bytes
+
+After that the script will scatter it all to the recipients and do what's needed.
+Damned script wizards.
+
+Meanwhile it'll start getting light soon, and I need to get the hell out as fast as
+possible, because if they catch me, off I go to Bair... Ah, Bair, without you I'd
+never have figured out how to set up that fucking shaitan-antenna.
+
+The fog made the task a bit easier, but unfortunately the limit on visibility works
+both ways. I thought I heard dogs in the distance, but maybe I'm just imagining
+it... In a thing like this it's easy to slip into paranoia. Yeah, the road home
+came out unusually long. Sleepless nights make themselves felt at my age. Pushing
+forty soon, after all. I look at the plots and I'm glad I made it before everyone
+woke up. Aunt Lyuda's door is closed; no signs of life from the others yet either.
+
+I start carefully taking it all apart and distributing it into different parts of
+the shed among the rest of the junk; it's important not to let the parts
+concentrate in one place. Ahead of me is the not-so-quick process of transferring
+the data onto MicroSDs, and then the no-less-fun process of carefully gluing them
+back into the cassettes...
+
+Having laid everything out and transferred all the data, two days later, at last, I
+can lie down properly. While washing up I noticed Uncle Grisha's car in the window.
+An old precinct cop, but retired for some forty years now. So he keeps an eye on
+Aunt Lyuda. He used to tell us over a shot with grandfather how he'd fancied her
+back in the day. And grandfather would tease him for never managing to make a move.
+And I was little, more interested in the chips and the string cheese on their table
+than in all that talk.
+
+They stood and talked, though, unusually long. About 25 minutes, probably, when it
+usually took no more than 10. Well then, seems he finally got bold and started
+trying to make up for lost time. It was with these thoughts that I lay down to
+sleep.
+
+I'm woken by a knock at the door.
+— Open up! Police!
+
+I suppose this was to be expected. Completely calm, I shout:
+— A minute, hold on, let me throw on a shirt!
+
+The knocking continues, and I calmly pull on my clothes. With luck they'll press my
+face to the wall and not the floor. The floor's cold.
+— Open up! Or we're coming in through the windows!
+— Yeah, hold on!
+
+I open the door, two of them burst in fully geared up, put me face-down on the
+floor. Fuck. Behind them the whole crew, three more in tactical gear, two in
+uniform, one in plain clothes. The whole zoo, basically. Then a pleasant-looking
+woman walks in, also in uniform, and reads out:
+— Surname First-name Patronymic, you are charged with violating Articles 275,
+205.1, 272 of the Criminal Code, as well as 13.3 and 13.4 of the Administrative
+Code [9]...
+
+Fuck, well thanks for not tacking on 282 [10] too. Though it wouldn't improve my
+situation much. From the very start it was clear how this would end. A shame I
+didn't manage to transmit the data. Though we never gave guarantees anyway, but
+until recently we worked steadily. Yeah, when you don't vet your clients, it can end
+badly.
+— Do you understand what you are charged with?
+— Yes.
+
+Screwed. Meanwhile the goons are trying to find something. Well, good luck to them
+sorting through that pile of junk.
+— In that case, we are beginning the emergency mobile session.
+
+Ah yes, the emergency mobile session. The regime's newest development... Or, like
+everything here, just a return to the roots. It differs from its predecessor only
+in... the presence of a lawyer! We are a state under the rule of law, after all, and
+the accused must have the right to a defense. And that really is a big advantage! A
+shame the lawyer can only be a state-appointed one, with all that that entails.
+
+They lift me and drag me out into the street. And if inside it was just a zoo, here
+a real nature reserve had gathered. So many people for one me, and at 4 a.m. too.
+Cute.
+— On your feet! The court is in session!
+
+I'm dumbfounded by these formalities. Magically there couldn't be a single chair,
+not a single bench. And the judge gets out of an official vehicle. Walks up to the
+just-set-out table and chair.
+— We begin the court session...
+
+They didn't offer me a seat after all, pity.
+— In the matter of citizen Surname First-name Patronymic...
+
+Yeah, yeah, here comes the classic "who art in heaven" [11], a formality, basically.
+I just enjoy the cool August air and the start of the dawn. Yeah, a beautiful spot.
+— Surname First-name Patronymic, do you understand the substance of the charge?
+— Yes.
+
+This bureaucratic language always pissed me off. But they sure herded a lot of
+people here. I think fewer people live in the village than they brought in.
+— The court withdraws to render its decision.
+
+Off she went after all. But yeah, formalities again. Well, it's tradition, and here
+we're all for sacred, traditional bonds [12], and such things must be observed.
+— Mind if I smoke?
+— Smell that?.. Fine, here. I can never refuse a man a cigarette.
+
+From somewhere in his spacesuit the brave cosmonaut produces a pack of Winston.
+Well, that'll do. Kindly enough he gives me one and lights it. I look at the sky. I
+always liked this early-morning gradient. I'm almost done with it when the car door
+opens.
+— As a result of the investigative actions it has been established...
+
+Yeah, go on. We all already know how this ends. It can't end any other way.
+— First-name Patronymic, do you have anything to say?
+— God will judge us all.
+
+And I'm not even a believer. But if he exists, then to hell with him and his trials
+like these.
+— ...Citizen Surname First-name Patronymic is sentenced to the supreme measure [13].
+The punishment takes effect immediately.
+
+Yeah, yeah, now the show's over. You can clap your hands.
+
+The little cosmonaut points me a direction and suggests I walk it myself. Thanks for
+not leading me with my arms twisted. He pointed to a field. The last thing I noticed
+looking back was the tears in Aunt Lyuda's and Uncle Grisha's eyes. I understand.
+Mine would well up too, if I hadn't cried mine out some four years ago.
+— Stop!
+
+Well then. That's it. Dew under my feet, a gradient with clouds overhead, and only a
+little dot glinting somewhere up there. Damned satellite. Should I be thinking about
+what was? Yeah, probably, but I'd like one last look at the view I've seen a thousand
+times already. One more cigarette would be nice.
+
+This was — 21.08.2027.
+
+================================================================
+TRANSLATOR'S NOTES (Russia-specific realities)
+
+[1] Kino — legendary Soviet/Russian rock band led by Viktor Tsoi; "Zvezda po imeni
+    Solntse" ("A Star Called the Sun") is one of its best-known songs.
+[2] "the assault" — implies death in combat; the setting is a near-future Russia at
+    war, where mobilized men die in front-line assaults.
+[3] QR-passport — a digital identity/QR code increasingly required to access goods
+    and services; an extrapolation of pandemic-era QR systems.
+[4] Chestny Znak ("Honest Mark") — Russia's real mandatory product track-and-trace
+    labelling system; here dystopically extended to bind each cigarette pack to a
+    citizen's passport.
+[5] Curfew — "komendantsky chas", a night-time curfew under martial-law conditions.
+[6] "15 days / two years" — 15 days of administrative arrest vs. a 2-year criminal
+    term for a repeat offense.
+[7] FSB — the Federal Security Service, Russia's principal security/intelligence
+    agency, here hunting clandestine satellite transmissions.
+[8] Tricolor TV — a major Russian satellite-television provider; its dishes are a
+    common rooftop sight.
+[9] Articles 275 / 205.1 / 272 of the Criminal Code = high treason / aiding
+    terrorism / unlawful access to computer information; 13.3 / 13.4 of the Code of
+    Administrative Offences cover illegal operation of communications equipment.
+[10] Article 282 — "incitement of hatred / extremism", notorious for broad use
+    against dissent.
+[11] "who art in heaven" — a line from the Lord's Prayer, used idiomatically for an
+    empty, ritualized recital.
+[12] "sacred, traditional bonds" ("skrepy") — an ironized state-ideology buzzword
+    for "traditional spiritual values".
+[13] "the supreme measure" ("vysshaya mera") — the Soviet/Russian euphemism for
+    capital punishment (the death penalty). Corresponds to ICD-10 code Y35.5,
+    "legal execution".

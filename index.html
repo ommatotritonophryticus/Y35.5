@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Y35.5 — Ledo de Ananaso</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="langpick">
+  <div>
+    <div class="lp-brand">Y35.5</div>
+    <div class="lp-artist">Ledo de Ananaso</div>
+    <div class="lp-q">выберите язык · select language · elektu lingvon</div>
+    <div class="lp-btns">
+      <button data-l="ru">Русский</button>
+      <button data-l="en">English</button>
+      <button data-l="eo">Esperanto</button>
+    </div>
+  </div>
+</div>
+<script>
+document.querySelectorAll('#langpick button').forEach(function(b){
+  b.onclick=function(){ location.href = b.dataset.l + '.html'; };
+});
+</script>
+</body>
+</html>
